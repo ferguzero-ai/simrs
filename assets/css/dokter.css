@@ -1,0 +1,514 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background: #f0f5fa;
+    color: #183047;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: linear-gradient(
+        165deg,
+        #073b58,
+        #075e73,
+        #087f83
+    );
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 16px;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px 8px 30px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(255,255,255,0.17);
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.brand h2 {
+    font-size: 26px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.brand small {
+    color: #b8e8ed;
+    font-size: 11px;
+}
+
+.menu-label {
+    color: #b0dce3;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 28px 12px 15px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu a,
+.sidebar-bottom a {
+    text-decoration: none;
+    color: #e1f4f7;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.menu a i {
+    width: 20px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.menu a:hover {
+    background: rgba(255,255,255,0.13);
+    transform: translateX(4px);
+}
+
+.menu a.active {
+    background: #ffffff;
+    color: #087c86;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 15px;
+}
+
+.sidebar-bottom a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* MAIN CONTENT */
+
+.main {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 28px 32px;
+}
+
+/* TOPBAR */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.topbar h1 {
+    font-size: 27px;
+    font-weight: 800;
+    color: #12364d;
+}
+
+.topbar p {
+    color: #718096;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 10px 16px;
+    border-radius: 15px;
+    border: 1px solid #e2eaf1;
+    box-shadow: 0 4px 12px rgba(24,48,71,0.04);
+}
+
+.avatar {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #d9f4f2;
+    color: #087f83;
+    font-size: 21px;
+}
+
+.profile strong {
+    font-size: 14px;
+    display: block;
+}
+
+.profile small {
+    color: #718096;
+    font-size: 12px;
+}
+
+/* WELCOME BANNER */
+
+.welcome {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        110deg,
+        #087e91,
+        #0ba5a5,
+        #4ac7bb
+    );
+    color: white;
+    border-radius: 22px;
+    padding: 30px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 22px rgba(8,126,145,0.18);
+}
+
+.welcome::after {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+    right: -65px;
+    top: -95px;
+}
+
+.welcome h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 75%;
+    color: #e5fffc;
+}
+
+.welcome-icon {
+    position: absolute;
+    right: 40px;
+    bottom: 18px;
+    font-size: 85px;
+    opacity: 0.25;
+}
+
+.poli {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 30px;
+    padding: 7px 13px;
+    margin-top: 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* STATISTIC CARDS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 26px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: white;
+    border: 1px solid #e3ebf2;
+    border-radius: 18px;
+    padding: 21px 17px;
+    box-shadow: 0 5px 16px rgba(30,60,90,0.05);
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(30,60,90,0.1);
+}
+
+.stat-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.blue {
+    background: #e0efff;
+    color: #2675d8;
+}
+
+.orange {
+    background: #fff1d8;
+    color: #dc8b13;
+}
+
+.purple {
+    background: #eee6ff;
+    color: #8054d4;
+}
+
+.green {
+    background: #d9f7e9;
+    color: #159b65;
+}
+
+.stat-card p {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.stat-card h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #17384d;
+    margin-top: 3px;
+}
+
+/* PATIENT TABLE */
+
+.table-card {
+    background: white;
+    border-radius: 20px;
+    border: 1px solid #e2eaf1;
+    box-shadow: 0 5px 18px rgba(30,60,90,0.05);
+    overflow: hidden;
+}
+
+.table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 23px;
+}
+
+.table-header h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #12364d;
+}
+
+.table-header p {
+    color: #718096;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.table-header > i {
+    font-size: 24px;
+    color: #0b929b;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #edf6f8;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    color: #356276;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #eaf0f5;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f3fafb;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* STATUS */
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.menunggu {
+    background: #fff0cf;
+    color: #a96a00;
+}
+
+.diperiksa {
+    background: #e5e9ff;
+    color: #5b4bc4;
+}
+
+.selesai {
+    background: #d9f7e9;
+    color: #137c50;
+}
+
+.batal {
+    background: #ffe3e3;
+    color: #b42318;
+}
+
+.empty {
+    text-align: center;
+    color: #94a3b8;
+    padding: 30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .main {
+        margin-left: 0;
+        width: 100%;
+        padding: 18px;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
+    }
+
+    .welcome-icon {
+        display: none;
+    }
+
+    .welcome p {
+        max-width: 100%;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .stat-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+/* PERBAIKAN NAVIGASI SIDEBAR */
+
+.sidebar {
+    z-index: 1000;
+}
+
+.menu {
+    position: relative;
+    z-index: 1001;
+}
+
+.menu a {
+    position: relative;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.menu a i {
+    pointer-events: none;
+}
+
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.18);
+    transform: translateX(4px);
+}
+
+.menu a.active {
+    background: #ffffff;
+    color: #087c86;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.main {
+    position: relative;
+    z-index: 1;
+}

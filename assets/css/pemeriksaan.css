@@ -1,0 +1,489 @@
+/* TOMBOL KEMBALI */
+
+.btn-kembali {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #087e87;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.btn-kembali:hover {
+    color: #04535b;
+}
+
+/* IDENTITAS PASIEN */
+
+.info-pasien {
+    background: linear-gradient(
+        120deg,
+        #087e91,
+        #0ba5a5,
+        #4ac7bb
+    );
+    color: white;
+    padding: 26px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 22px rgba(8,126,145,0.16);
+}
+
+.info-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.info-title i {
+    font-size: 24px;
+}
+
+.info-title h2 {
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-grid > div {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 13px;
+}
+
+.info-grid small {
+    display: block;
+    color: #d8f9f6;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.info-grid strong {
+    font-size: 16px;
+}
+
+/* FORM PEMERIKSAAN */
+
+.form-card {
+    background: white;
+    border: 1px solid #e2eaf1;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(30,60,90,0.06);
+}
+
+.form-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5edf2;
+    margin-bottom: 25px;
+}
+
+.form-heading > i {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    background: #dff5f3;
+    color: #078b95;
+    border-radius: 14px;
+    font-size: 23px;
+}
+
+.form-heading h2 {
+    font-size: 21px;
+    color: #12364d;
+}
+
+.form-heading p {
+    font-size: 13px;
+    color: #718096;
+    margin-top: 4px;
+}
+
+/* INPUT FORM */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #29465b;
+    margin-bottom: 9px;
+}
+
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9e4ed;
+    border-radius: 12px;
+    background: #f8fbfd;
+    color: #183047;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+    transition: 0.2s;
+}
+
+.form-group textarea:focus {
+    background: white;
+    border-color: #0ba5a5;
+    box-shadow: 0 0 0 3px rgba(11,165,165,0.12);
+}
+
+.form-group textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* TOMBOL */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 15px;
+    border-top: 1px solid #e5edf2;
+}
+
+.btn-simpan,
+.btn-batal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 20px;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-simpan {
+    border: none;
+    background: linear-gradient(
+        120deg,
+        #078b95,
+        #0ba5a5
+    );
+    color: white;
+}
+
+.btn-simpan:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(7,139,149,0.25);
+}
+
+.btn-batal {
+    background: #f1f5f9;
+    border: 1px solid #dce5ed;
+    color: #475569;
+}
+
+.btn-batal:hover {
+    background: #e2e8f0;
+}
+
+.alert-error {
+    padding: 15px;
+    background: #ffe3e3;
+    color: #b42318;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card {
+        padding: 18px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+}
+/* ==================================
+   RESEP OBAT DOKTER
+================================== */
+
+.resep-section {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    border-radius: 15px;
+}
+
+.resep-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.resep-heading h2 {
+    color: #0f766e;
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+.resep-heading p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.btn-tambah-obat {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #0d9488;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-tambah-obat:hover {
+    background: #0f766e;
+}
+
+.obat-item {
+    background: white;
+    padding: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    margin-top: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+.obat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.obat-header strong {
+    color: #134e4a;
+    font-size: 17px;
+}
+
+.btn-hapus-obat {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #fee2e2;
+    color: #b91c1c;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn-hapus-obat:hover {
+    background: #fecaca;
+}
+
+.resep-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.resep-section .form-group {
+    margin-bottom: 16px;
+}
+
+.resep-section label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.resep-section input,
+.resep-section select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    color: #334155;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.resep-section input:focus,
+.resep-section select:focus {
+    border-color: #0d9488;
+    box-shadow: 0 0 0 3px rgba(13,148,136,0.12);
+}
+
+@media (max-width: 768px) {
+
+    .resep-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resep-section {
+        padding: 15px;
+    }
+
+    .resep-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+/* ==========================
+   TINDAKAN MEDIS
+========================== */
+
+.tindakan-item {
+    background: #f8fbff;
+    border: 1px solid #dbeafe;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 16px;
+}
+
+.tindakan-item .form-group {
+    margin-bottom: 15px;
+}
+
+.subtotal-tindakan {
+    color: #2563eb;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.total-tindakan {
+    background: linear-gradient(
+        135deg,
+        #eff6ff,
+        #dbeafe
+    );
+
+    border: 1px solid #bfdbfe;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 20px;
+    color: #1e40af;
+}
+
+.total-tindakan strong {
+    font-size: 14px;
+}
+
+.total-tindakan h2 {
+    color: #2563eb;
+    font-size: 26px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+/* TOMBOL TAMBAH */
+
+.resep-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-tambah-obat {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-tambah-obat:hover {
+    background: #1d4ed8;
+}
+
+.btn-hapus-obat {
+    background: #fee2e2;
+    color: #dc2626;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.btn-hapus-obat:hover {
+    background: #fecaca;
+}
+
+.obat-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.resep-section {
+    margin-top: 25px;
+}
+
+@media (max-width: 768px) {
+
+    .resep-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-tambah-obat {
+        width: 100%;
+    }
+
+    .tindakan-item {
+        padding: 15px;
+    }
+}

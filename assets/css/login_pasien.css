@@ -1,0 +1,221 @@
+.login-pasien-page,
+.login-pasien-page * {
+    box-sizing: border-box;
+}
+
+.login-pasien-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #18334b;
+}
+
+.lp-container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 45% 55%;
+}
+
+.lp-left {
+    background: linear-gradient(145deg, #075985, #1688c4);
+    color: white;
+    padding: 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.lp-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 55px;
+}
+
+.lp-brand i {
+    font-size: 38px;
+}
+
+.lp-brand h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.lp-intro h1 {
+    font-size: 44px;
+    margin: 0 0 15px;
+}
+
+.lp-intro p {
+    line-height: 1.8;
+    color: #e0f2fe;
+    margin-bottom: 35px;
+}
+
+.lp-feature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.lp-feature i {
+    font-size: 22px;
+}
+
+.lp-right {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 30px;
+}
+
+.lp-back {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+    color: #1479bd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.lp-form-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 65, 110, 0.09);
+}
+
+.lp-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background: #e5f4ff;
+    color: #1479bd;
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.lp-form-box h2 {
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.lp-subtitle {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.lp-group {
+    margin-bottom: 20px;
+}
+
+.lp-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.lp-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.lp-group input:focus {
+    border-color: #1479bd;
+    box-shadow: 0 0 0 3px #d9efff;
+}
+
+.lp-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #1479bd;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.lp-button:hover {
+    background: #0c5d95;
+}
+
+.lp-register {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 22px;
+    color: #64748b;
+}
+
+.lp-register a {
+    color: #1479bd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.lp-error {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+
+    .lp-container {
+        grid-template-columns: 1fr;
+    }
+
+    .lp-left {
+        padding: 30px;
+    }
+
+    .lp-brand {
+        margin-bottom: 15px;
+    }
+
+    .lp-intro h1 {
+        font-size: 30px;
+    }
+
+    .lp-intro p {
+        margin-bottom: 0;
+    }
+
+    .lp-feature {
+        display: none;
+    }
+}
+.lp-register {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.lp-register a {
+    color: #0879bd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.lp-register a:hover {
+    text-decoration: underline;
+}

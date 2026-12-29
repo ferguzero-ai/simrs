@@ -1,0 +1,449 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background: #EAF4FF;
+    color: #1E3A5F;
+    min-height: 100vh;
+}
+
+/* =========================
+   LAYOUT UTAMA
+========================= */
+
+.dp-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.dp-sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    min-height: 100vh;
+    background: linear-gradient(
+        180deg,
+        #FFFFFF 0%,
+        #F0F7FF 100%
+    );
+    border-right: 1px solid #D5E7FA;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 0 20px rgba(37, 99, 235, 0.04);
+}
+
+/* =========================
+   LOGO SIMRS
+========================= */
+
+.dp-brand {
+    color: #2563EB;
+    font-size: 23px;
+    font-weight: 800;
+    text-align: center;
+    padding: 12px 0 25px;
+    border-bottom: 1px solid #DBEAFE;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.dp-brand i {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: #2563EB;
+}
+
+.dp-brand h1,
+.dp-brand h2,
+.dp-brand h3 {
+    font-size: 23px;
+    font-weight: 800;
+    color: #2563EB;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.dp-brand p,
+.dp-brand span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748B;
+}
+
+/* =========================
+   MENU SIDEBAR
+========================= */
+
+.dp-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dp-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 16px;
+    text-decoration: none;
+    color: #45617F;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+.dp-menu a i {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.dp-menu a:hover {
+    background: #DBEAFE;
+    color: #1D4ED8;
+    transform: translateX(4px);
+}
+
+.dp-menu a.active {
+    background: linear-gradient(
+        135deg,
+        #60A5FA,
+        #2563EB
+    );
+    color: #FFFFFF;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.2);
+}
+
+/* =========================
+   LOGOUT
+========================= */
+
+.dp-logout {
+    margin-top: auto;
+    display: block;
+    text-align: center;
+    padding: 13px;
+    border-radius: 12px;
+    background: #FFF1F2;
+    color: #DC2626;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.dp-logout:hover {
+    background: #DC2626;
+    color: #FFFFFF;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.dp-main {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+    background: linear-gradient(
+        135deg,
+        #EAF4FF 0%,
+        #F8FBFF 55%,
+        #DBEAFE 100%
+    );
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.dp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.dp-header h1,
+.dp-header h2 {
+    font-size: 25px;
+    color: #1E3A5F;
+    font-weight: 700;
+}
+
+.dp-user {
+    background: #FFFFFF;
+    padding: 10px 18px;
+    border: 1px solid #DBEAFE;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2563EB;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.06);
+}
+
+/* =========================
+   WELCOME BANNER
+========================= */
+
+.dp-welcome {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        120deg,
+        #2563EB 0%,
+        #60A5FA 60%,
+        #7DD3FC 100%
+    );
+    padding: 30px;
+    border-radius: 22px;
+    color: #FFFFFF;
+    margin-bottom: 28px;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.18);
+}
+
+.dp-welcome::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    right: -50px;
+    top: -65px;
+    pointer-events: none;
+}
+
+.dp-welcome h1,
+.dp-welcome h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.dp-welcome p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #EFF6FF;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.dp-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 11px;
+    background: #FFFFFF;
+    color: #2563EB;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.dp-btn:hover {
+    background: #EFF6FF;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   INFORMASI PASIEN
+========================= */
+
+.dp-info {
+    background: #FFFFFF;
+    padding: 22px;
+    border: 1px solid #DBEAFE;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 18px rgba(37, 99, 235, 0.06);
+}
+
+.dp-info h2,
+.dp-info h3 {
+    color: #1E3A5F;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.dp-info p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #526A85;
+}
+
+/* =========================
+   CARD MENU
+========================= */
+
+.dp-cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(210px, 1fr)
+    );
+    gap: 20px;
+}
+
+.dp-card {
+    display: block;
+    background: #FFFFFF;
+    padding: 24px;
+    border: 1px solid #DBEAFE;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #1E3A5F;
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.06);
+    transition: 0.3s ease;
+}
+
+.dp-card:hover {
+    transform: translateY(-5px);
+    border-color: #93C5FD;
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.14);
+}
+
+.dp-card h2,
+.dp-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1E3A5F;
+    margin-bottom: 8px;
+}
+
+.dp-card p {
+    font-size: 13px;
+    color: #64748B;
+    line-height: 1.6;
+}
+
+/* =========================
+   ICON CARD
+========================= */
+
+.dp-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        #DBEAFE,
+        #BFDBFE
+    );
+    color: #2563EB;
+    border-radius: 15px;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .dp-sidebar {
+        width: 210px;
+    }
+
+    .dp-main {
+        padding: 22px;
+    }
+
+    .dp-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 650px) {
+
+    .dp-layout {
+        flex-direction: column;
+    }
+
+    .dp-sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 15px;
+        border-right: none;
+        border-bottom: 1px solid #DBEAFE;
+    }
+
+    .dp-brand {
+        margin-bottom: 12px;
+        padding: 5px 0 12px;
+    }
+
+    .dp-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .dp-menu a {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .dp-logout {
+        margin-top: 12px;
+    }
+
+    .dp-main {
+        padding: 16px;
+    }
+
+    .dp-header {
+        flex-wrap: wrap;
+    }
+
+    .dp-header h1,
+    .dp-header h2 {
+        font-size: 21px;
+    }
+
+    .dp-welcome {
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    .dp-welcome h1,
+    .dp-welcome h2 {
+        font-size: 21px;
+    }
+
+    .dp-cards {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .dp-card {
+        padding: 18px;
+    }
+}

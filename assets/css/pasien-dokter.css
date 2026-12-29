@@ -1,0 +1,226 @@
+/* BANNER */
+
+.patient-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 22px;
+    color: white;
+    background: linear-gradient(
+        115deg,
+        #087e91,
+        #0ba5a5,
+        #4ac7bb
+    );
+    box-shadow: 0 8px 24px rgba(8,126,145,0.18);
+}
+
+.patient-banner h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.patient-banner p {
+    font-size: 14px;
+    color: #e5fffc;
+    line-height: 1.6;
+}
+
+.patient-banner > i {
+    font-size: 65px;
+    opacity: 0.35;
+    margin-right: 20px;
+}
+
+/* CARD */
+
+.patient-card {
+    background: white;
+    border: 1px solid #e2eaf1;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(30,60,90,0.06);
+}
+
+.patient-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 24px;
+}
+
+.patient-header h2 {
+    font-size: 21px;
+    color: #12364d;
+    font-weight: 800;
+}
+
+.patient-header p {
+    color: #718096;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* SEARCH */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 8px 6px 14px;
+    border: 1px solid #dbe5ed;
+    background: #f7fafc;
+    border-radius: 12px;
+}
+
+.search-box i {
+    color: #78909c;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 13px;
+    color: #183047;
+    width: 180px;
+}
+
+.search-box button {
+    border: none;
+    background: #078b95;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 9px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-box button:hover {
+    background: #056b76;
+}
+
+/* TABLE */
+
+.patient-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.patient-card thead {
+    background: #edf6f8;
+}
+
+.patient-card th {
+    padding: 16px;
+    text-align: left;
+    font-size: 13px;
+    color: #356276;
+    white-space: nowrap;
+}
+
+.patient-card td {
+    padding: 16px;
+    font-size: 14px;
+    color: #334155;
+    border-bottom: 1px solid #eaf0f5;
+}
+
+.patient-card tbody tr:hover {
+    background: #f1fafb;
+}
+
+.patient-card tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* NOMOR ANTREAN */
+
+.queue-number {
+    display: inline-block;
+    background: #e0f4f4;
+    color: #087e87;
+    font-weight: 700;
+    padding: 7px 12px;
+    border-radius: 9px;
+}
+
+/* TOMBOL PERIKSA */
+
+.btn-periksa {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    background: linear-gradient(
+        120deg,
+        #078b95,
+        #0ba5a5
+    );
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.btn-periksa:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(7,139,149,0.25);
+}
+
+.no-action {
+    color: #94a3b8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .patient-banner {
+        padding: 22px;
+    }
+
+    .patient-banner > i {
+        display: none;
+    }
+
+    .patient-header {
+        padding: 18px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .patient-card table {
+        min-width: 850px;
+    }
+
+}
+.alert-success {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #d9f7e9;
+    color: #137c50;
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}

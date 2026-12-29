@@ -1,0 +1,322 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* ==========================
+   GLOBAL
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background: #f0f7ff;
+    color: #18334b;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 260px;
+    height: 100vh;
+
+    background: #ffffff;
+
+    border-right: 1px solid #dbeafe;
+
+    overflow-y: auto;
+    z-index: 1000;
+
+    box-shadow: 3px 0 20px rgba(20, 80, 120, 0.05);
+}
+
+/* ==========================
+   BRAND
+========================== */
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 25px 22px;
+
+    border-bottom: 1px solid #e2edf7;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #279ce6,
+        #1479bd
+    );
+
+    color: white;
+    border-radius: 14px;
+
+    font-size: 24px;
+
+    box-shadow: 0 5px 12px rgba(20, 121, 189, 0.2);
+}
+
+.sidebar-brand h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #1479bd;
+}
+
+.sidebar-brand small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ==========================
+   SIDEBAR MENU
+========================== */
+
+.sidebar-menu {
+    padding: 20px 14px;
+}
+
+.menu-label {
+    margin: 18px 12px 12px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    color: #94a3b8;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 14px 16px;
+    margin-bottom: 6px;
+
+    border-radius: 12px;
+
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.menu-item i {
+    width: 20px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.menu-item:hover {
+    background: #eaf5ff;
+    color: #1479bd;
+}
+
+.menu-item.active {
+    background: linear-gradient(
+        135deg,
+        #258de0,
+        #1479bd
+    );
+
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(20, 121, 189, 0.2);
+}
+
+.menu-item.logout {
+    color: #dc2626;
+}
+
+.menu-item.logout:hover {
+    background: #fef2f2;
+}
+
+/* ==========================
+   MAIN CONTENT
+========================== */
+
+.main-content {
+    margin-left: 260px;
+    min-height: 100vh;
+}
+
+/* ==========================
+   TOPBAR
+========================== */
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding: 18px 30px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-bottom: 1px solid #dbeafe;
+
+    box-shadow: 0 3px 15px rgba(20, 80, 120, 0.05);
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.topbar h2 {
+    font-size: 22px;
+    color: #163b5c;
+    font-weight: 800;
+}
+
+.topbar p {
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.menu-toggle {
+    display: none;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #e5f4ff;
+    color: #1479bd;
+
+    font-size: 18px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 44px;
+    height: 44px;
+
+    display: grid;
+    place-items: center;
+
+    background: #dbeeff;
+    color: #1479bd;
+
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.user-detail strong {
+    display: block;
+    color: #163b5c;
+    font-size: 14px;
+}
+
+.user-detail small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.content {
+    max-width: 1500px;
+    margin: auto;
+    padding: 28px 30px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+    padding: 22px;
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        left: -260px;
+        transition: left 0.25s ease;
+    }
+
+    .sidebar.show {
+        left: 0;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .menu-toggle {
+        display: grid;
+        place-items: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .topbar {
+        padding: 14px 16px;
+    }
+
+    .topbar h2 {
+        font-size: 17px;
+    }
+
+    .user-detail {
+        display: none;
+    }
+
+    .content {
+        padding: 18px 15px;
+    }
+}

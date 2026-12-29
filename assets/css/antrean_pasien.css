@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f7ff, #dbeafe);
+    color: #1e3a5f;
+    padding: 35px 20px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(37, 99, 235, 0.08);
+}
+
+/* TOMBOL KEMBALI */
+.btn-back {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.btn-back:hover {
+    background: #1d4ed8;
+}
+
+/* JUDUL */
+.container h1 {
+    font-size: 28px;
+    color: #1e3a5f;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-top: 8px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* CARD ANTREAN */
+.card-antrean {
+    background: white;
+    border: 1px solid #dbeafe;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(37, 99, 235, 0.08);
+}
+
+/* HEADER ANTREAN */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background: linear-gradient(
+        110deg,
+        #2563eb,
+        #3b82f6,
+        #7dd3fc
+    );
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.label-nomor {
+    font-size: 14px;
+    color: #e0f2fe;
+}
+
+.card-header h2 {
+    font-size: 38px;
+    color: white;
+    margin-top: 5px;
+}
+
+/* STATUS */
+.status {
+    background: white;
+    color: #2563eb;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* DETAIL ANTREAN */
+.detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.detail-item {
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.detail-item span {
+    display: block;
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.detail-item strong {
+    font-size: 16px;
+    color: #1e3a5f;
+    overflow-wrap: anywhere;
+}
+
+/* BELUM ADA ANTREAN */
+.empty {
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    padding: 35px 20px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.empty h3 {
+    color: #1e3a5f;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.empty p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* TOMBOL DAFTAR */
+.btn-daftar {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-daftar:hover {
+    background: #1d4ed8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .detail {
+        grid-template-columns: 1fr;
+    }
+
+    .card-header {
+        flex-wrap: wrap;
+    }
+
+    .container h1 {
+        font-size: 24px;
+    }
+}

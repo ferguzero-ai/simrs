@@ -1,0 +1,986 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    background: #EAF4FF;
+    color: #1E3A5F;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 245px;
+    flex-shrink: 0;
+    background: linear-gradient(
+        180deg,
+        #ffffff,
+        #f1f7ff
+    );
+    border-right: 1px solid #dce8f5;
+    padding: 26px 18px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.brand {
+    padding: 10px 12px 25px;
+    border-bottom: 1px solid #E2E8F0;
+    margin-bottom: 20px;
+}
+
+.brand h2 {
+    font-size: 27px;
+    color: #2563EB;
+    font-weight: 800;
+}
+
+.brand p {
+    color: #64748B;
+    font-size: 13px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav a {
+    padding: 13px 15px;
+    border-radius: 12px;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+    background: #EFF6FF;
+    color: #2563EB;
+}
+
+.sidebar nav a.active {
+    background: #DBEAFE;
+    color: #1D4ED8;
+}
+
+.sidebar nav a.logout {
+    color: #DC2626;
+    margin-top: 15px;
+}
+
+/* CONTENT */
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 32px;
+}
+
+.page-header {
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    color: #173B67;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.page-header p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* FILTER */
+
+.filter-card,
+.table-card {
+    background: #FFFFFF;
+    border: 1px solid #DCEAF8;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 5px 18px rgba(37, 99, 235, 0.05);
+    margin-bottom: 22px;
+}
+
+.filter-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    height: 43px;
+    border: 1px solid #CBDDF0;
+    border-radius: 10px;
+    background: #F8FBFF;
+    color: #1E3A5F;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+    border-color: #3B82F6;
+}
+
+/* BUTTON */
+
+.btn,
+.btn-detail {
+    border: none;
+    background: #2563EB;
+    color: white;
+    border-radius: 10px;
+    padding: 11px 17px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.btn {
+    min-height: 43px;
+}
+
+.btn:hover,
+.btn-detail:hover {
+    background: #1D4ED8;
+}
+
+.btn.secondary {
+    background: #E8F1FC;
+    color: #24538A;
+}
+
+.btn.secondary:hover {
+    background: #D6E7FA;
+}
+
+.btn-detail {
+    background: #DBEAFE;
+    color: #1D4ED8;
+    padding: 8px 13px;
+}
+
+.btn-detail:hover {
+    color: white;
+}
+
+/* TABLE */
+
+.table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.table-header h2 {
+    font-size: 19px;
+    color: #173B67;
+}
+
+.count {
+    background: #DBEAFE;
+    color: #1D4ED8;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #EAF3FF;
+}
+
+th {
+    text-align: left;
+    padding: 13px 12px;
+    color: #24538A;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #E2E8F0;
+    font-size: 13px;
+    color: #334155;
+}
+
+td small {
+    display: block;
+    margin-top: 4px;
+    color: #64748B;
+}
+
+tbody tr:hover {
+    background: #F8FBFF;
+}
+
+.empty {
+    text-align: center;
+    padding: 35px;
+    color: #64748B;
+}
+
+/* STATUS */
+
+.status,
+.penjamin {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.penjamin {
+    background: #E0F2FE;
+    color: #0369A1;
+}
+
+.waiting {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.processing {
+    background: #DBEAFE;
+    color: #1D4ED8;
+}
+
+.ready {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.finished {
+    background: #E2E8F0;
+    color: #475569;
+}
+
+/* ALERT */
+
+.alert {
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.success {
+    background: #DCFCE7;
+    color: #166534;
+}
+
+.danger {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+/* MODAL DETAIL */
+
+dialog {
+    border: none;
+    border-radius: 20px;
+    padding: 25px;
+    width: 850px;
+    max-width: 94vw;
+    max-height: 85vh;
+    overflow-y: auto;
+    margin: auto;
+    background: white;
+    color: #1E3A5F;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+dialog::backdrop {
+    background: rgba(15, 23, 42, 0.5);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.modal-header h2 {
+    font-size: 23px;
+    color: #173B67;
+}
+
+.close {
+    border: none;
+    background: #EAF3FF;
+    color: #2563EB;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.patient-info {
+    background: #F0F7FF;
+    border: 1px solid #DCEAF8;
+    border-radius: 14px;
+    padding: 16px;
+    margin: 15px 0;
+}
+
+.patient-info p {
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+dialog h3 {
+    font-size: 17px;
+    margin: 20px 0 12px;
+}
+
+.total {
+    text-align: right;
+    background: #EAF3FF;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .filter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+}
+/* ==========================
+   DETAIL PELAYANAN RESEP
+========================== */
+
+dialog {
+    width: min(900px, 94vw);
+    max-width: 94vw;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: none;
+    border-radius: 22px;
+    padding: 25px;
+    background: #ffffff;
+    color: #1e3a5f;
+    box-shadow: 0 20px 60px rgba(15, 45, 90, 0.2);
+}
+
+dialog::backdrop {
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(3px);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #dbeafe;
+}
+
+.modal-header h2 {
+    font-size: 22px;
+    color: #1e3a5f;
+}
+
+.close {
+    border: none;
+    background: #eaf4ff;
+    color: #2563eb;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* NOMOR ANTREAN */
+
+.queue-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(
+        135deg,
+        #eff6ff,
+        #dbeafe
+    );
+    padding: 20px;
+    border-radius: 16px;
+    margin: 18px 0;
+}
+
+.queue-box small {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.queue-box h1 {
+    color: #2563eb;
+    font-size: 36px;
+    margin: 4px 0 0;
+}
+
+/* CAP PENJAMIN */
+
+.cap-bpjs {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 10px 24px;
+    border: 1px solid #86efac;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.cap-umum {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 10px 24px;
+    border: 1px solid #93c5fd;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+/* INFORMASI PASIEN */
+
+.patient-info {
+    background: #f8fbff;
+    border: 1px solid #dbeafe;
+    border-radius: 15px;
+    padding: 18px;
+    margin: 16px 0;
+}
+
+.patient-info h3,
+.payment-box h3 {
+    font-size: 17px;
+    color: #1e40af;
+    margin-bottom: 14px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 20px;
+}
+
+.info-grid p {
+    margin: 0;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.info-grid b {
+    display: block;
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+/* PEMBAYARAN */
+
+.payment-box {
+    border: 1px solid #dbeafe;
+    background: #f8fbff;
+    padding: 18px;
+    border-radius: 16px;
+    margin: 18px 0;
+}
+
+.payment-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    gap: 10px;
+}
+
+.bpjs-notice {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+
+.bpjs-notice p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.total-tagihan {
+    background: #dbeafe;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 15px;
+}
+
+.total-tagihan small {
+    color: #475569;
+}
+
+.total-tagihan h2 {
+    color: #2563eb;
+    font-size: 27px;
+    margin-top: 5px;
+}
+
+.payment-box select,
+.payment-box input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    background: white;
+    color: #1e3a5f;
+    margin-top: 8px;
+    font-family: inherit;
+}
+
+.metode-panel {
+    margin-top: 15px;
+}
+
+.metode-panel[hidden] {
+    display: none !important;
+}
+
+/* QRIS */
+
+.qris-box {
+    text-align: center;
+    background: white;
+    border: 1px solid #bfdbfe;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.qris-box img {
+    width: 210px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.qris-box h2 {
+    color: #2563eb;
+    margin: 10px 0;
+}
+
+.verifikasi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* TOMBOL */
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.modal-actions .btn {
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    dialog {
+        padding: 16px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-actions {
+        flex-wrap: wrap;
+    }
+
+    .modal-header h2 {
+        font-size: 18px;
+    }
+
+}
+/* ==================================
+   RINCIAN PEMBAYARAN
+================================== */
+
+.payment-box {
+    background: #f0f7ff;
+    border: 1px solid #cfe3ff;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.payment-box h3 {
+    color: #1e40af;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.payment-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #dbeafe;
+    font-size: 14px;
+    color: #475569;
+}
+
+.payment-line strong {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+.payment-box hr {
+    border: none;
+    border-top: 1px dashed #93c5fd;
+    margin: 15px 0;
+}
+
+/* TOTAL TAGIHAN */
+
+.total-tagihan {
+    background: linear-gradient(135deg, #2563eb, #0ea5e9);
+    color: white;
+    padding: 20px;
+    border-radius: 14px;
+    margin-top: 18px;
+}
+
+.total-tagihan small {
+    color: #dbeafe;
+    font-size: 13px;
+}
+
+.total-tagihan h2 {
+    color: white;
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+/* BPJS */
+
+.bpjs-notice {
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+    color: #047857;
+}
+
+.bpjs-notice p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* METODE PEMBAYARAN */
+
+.metode-panel {
+    margin-top: 15px;
+    padding: 15px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+}
+
+.metode-panel[hidden] {
+    display: none !important;
+}
+
+.payment-box select,
+.payment-box input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    background: white;
+    font-size: 14px;
+    color: #1e3a5f;
+}
+
+.payment-box select:focus,
+.payment-box input:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+/* QRIS */
+
+.qris-box {
+    text-align: center;
+}
+
+.qris-box img {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    padding: 10px;
+    background: white;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+}
+
+.qris-box h2 {
+    color: #1d4ed8;
+    margin: 12px 0;
+}
+
+.verifikasi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #334155;
+    margin-top: 15px;
+}
+
+/* TOMBOL MODAL */
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* MODAL DETAIL */
+
+dialog {
+    width: min(850px, 94vw);
+    max-height: 90vh;
+    overflow-y: auto;
+    border: none;
+    border-radius: 20px;
+    padding: 24px;
+    background: #ffffff;
+    color: #1e3a5f;
+    box-shadow: 0 20px 60px rgba(30, 64, 175, 0.2);
+}
+
+dialog::backdrop {
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(3px);
+}
+
+@media (max-width: 600px) {
+
+    dialog {
+        padding: 15px;
+    }
+
+    .payment-line {
+        font-size: 13px;
+    }
+
+    .total-tagihan h2 {
+        font-size: 23px;
+    }
+
+}
+/* ==========================
+   PEMBAYARAN PASIEN
+========================== */
+
+[hidden] {
+    display: none !important;
+}
+
+.metode-panel {
+    margin-top: 18px;
+    padding: 16px;
+    background: #f1f7ff;
+    border: 1px solid #d6e6ff;
+    border-radius: 14px;
+}
+
+.payment-box select,
+.payment-box input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cbdcf2;
+    border-radius: 10px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    background: white;
+}
+
+.qris-box {
+    text-align: center;
+}
+
+.qris-box img {
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+    background: white;
+    padding: 12px;
+    border-radius: 14px;
+    margin: 15px auto;
+    border: 1px solid #d6e6ff;
+}
+
+.qris-box h2 {
+    color: #1764c0;
+    margin: 12px 0;
+}
+
+.verifikasi {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    padding: 12px;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.verifikasi input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+dialog {
+    width: min(900px, 94vw);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+dialog::backdrop {
+    background: rgba(15, 35, 65, 0.55);
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
